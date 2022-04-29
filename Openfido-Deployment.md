@@ -15,8 +15,9 @@ You will need to have the following accounts and applications installed for modu
 8. You need an id_rsa ssh key configured and working with github. For consistency and standards, do not modify this to the other formats! 
 
 # Terraform
-
+<br>
 **IMPORTANT**
+<br>
 Reach out to Jimmy or Duncan to get the correct token for the service you are redeploying!! Otherwise, this process will get MUCH more complicated.
 
 1. Navigate with your CLI to the service in the prod folder you want to redeploy. (E.G. terraform\enviroments\prod\services\ecs_app)(WARNING: SES is currently not controlled entirely by us, and therefore you should not touch it!) 
@@ -67,7 +68,9 @@ push-app:
 4. Continue with defaults for all the next steps, and then deploy the update after reviewing it. 
 
 (IF CHANGING THE API TOKEN, WE NEED TO MANUALLY UPDATE THE TASK DEFINITION OF THAT SERVICE AGAIN)
+<br>
 **IMPORTANT**
+<br>
 BEFORE CONTINUING: confirm the number of keys in the database for your service, in the application and the applicationsystempermission tables. Note their names and Ids, and how many are in each. It is VERY sensitive, and replacing them will need to be done in the correct order! BE EXACT! If your not sure, don't touch them, and reach out to Jimmy or Duncan. 
  
 5. If, for any reason, the token is invalid and needed to be changed, we need to connect to the openfido-prod-db-tunnel (located in ec2, select the instances tab on the left) (Reach out to Duncan or Jimmy for the .pem file, otherwise you cannot access it!)
