@@ -14,10 +14,10 @@ You will need to have the following accounts and applications installed for modu
 7. You need to have terraform installed on your system.
 8. You need an id_rsa ssh key configured and working with github. For consistency and standards, do not modify this to the other formats! 
 
-# Terraform
-<br>
-**IMPORTANT**
-<br>
+# Terraform  
+
+**IMPORTANT**  
+
 Reach out to Jimmy or Duncan to get the correct token for the service you are redeploying!! Otherwise, this process will get MUCH more complicated.
 
 1. Navigate with your CLI to the service in the prod folder you want to redeploy. (E.G. terraform\enviroments\prod\services\ecs_app)(WARNING: SES is currently not controlled entirely by us, and therefore you should not touch it!) 
