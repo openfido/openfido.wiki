@@ -45,7 +45,7 @@ Change to the docker directory in the repo.
     # Build the docker image, using the SSH private key you use for github
     docker-compose build --build-arg SSH_PRIVATE_KEY="$(cat ~/.ssh/id_rsa)"
 ```
-2. Run `docker images`, and under repository, copy the image name you need. Then, sign in to the account you need to update the docker image (either openfido-prod or openfido-stage). Go the the ecr (Elastic Container Registry) and copy the URI for the container you are rebuilding. You will need to use the original full URI and also modify it for the next step. The modified URI is the original URI with everything after the `/` removed. (e.g. `<censored>.amazonaws.com`)
+2. Run `docker images`, and under repository, copy the image name you need. Then, sign in to the account you need to update the docker image (either openfido-prod or openfido-stage). Go to the ecr (Elastic Container Registry) and copy the URI for the container you are rebuilding. You will need to use the original full URI and also modify it for the next step. The modified URI is the original URI with everything after the `/` removed. (e.g. `<censored>.amazonaws.com`)
 3. Request an example makefile from another developer, or build your own.
 ```
 .PHONY: ecr-validation
