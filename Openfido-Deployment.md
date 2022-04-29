@@ -76,14 +76,14 @@ push-app:
 BEFORE CONTINUING: confirm the number of keys in the database for your service, in the application and the applicationsystempermission tables. Note their names and Ids, and how many are in each. It is VERY sensitive, and replacing them will need to be done in the correct order! BE EXACT! If your not sure, don't touch them, and reach out to Jimmy or Duncan. 
  
 5. If, for any reason, the token is invalid and needed to be changed, we need to connect to the openfido-prod-db-tunnel (located in ec2, select the instances tab on the left) (Reach out to Duncan or Jimmy for the .pem file, otherwise you cannot access it!)
-6. give token to docker to read the ecr `$(aws ecr get-login --no-include-email --region us-east-1)`
+6. Give the token to docker to read the ecr `$(aws ecr get-login --no-include-email --region us-east-1)`
 7. Run the image `docker run -it <paste_URI_here> sh` (the same URI from before!)
 8. In the docker container, you need to export the database URI `export SQLALCHEMY_DATABASE_URI=<insert_db_url_here>`. Reach out to Jimmy or Duncan for the url. 
 9. In the container, invoke the necessary command for the service. (E.G. `invoke create-application-key -n "react client" -p REACT_CLIENT`) Refer to [here](https://github.com/slacgismo/openfido/blob/master/terraform/provisioning.md) for more information. Copy the token, and update the task definition of the service with the new token.
 10. Make sure the token is updated in the correct areas it is used. E.G.
 * In the database, update the application and applicationsystempermission entries.
 * In the openfido client config, update the prod (or stage) api token. 
-* Since this is for the app service, we will also need to redeploy the react client. Just push the update to master and update the tag. (This will be changed in the future)
+* Since this example is for the app service, we will also need to redeploy the react client. Just push the update to master and update the tag. (This will be changed in the future)
 
 The application should be successfully deployed at this point. If not... debug!
 
