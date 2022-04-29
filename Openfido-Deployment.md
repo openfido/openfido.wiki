@@ -80,12 +80,6 @@ BEFORE CONTINUING: confirm the number of keys in the database for your service, 
 * In the openfido client config, update the prod (or stage) api token. 
 * Since this is for the app service, we will also need to redeploy the react client. Just push the update to master and update the tag. (This will be changed in the future)
 
-
-
-# PGADMIN
-
-1. Sign in to pgadmin for your app (prod or stage)
-2. Navigate to the service you are replacing. 
-3. 
+The application should be successfully deployed at this point. If not... debug!
 
 
