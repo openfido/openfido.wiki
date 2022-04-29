@@ -71,7 +71,7 @@ push-app:
 6. give token to docker to read the ecr `$(aws ecr get-login --no-include-email --region us-east-1)`
 7. Run the image `docker run -it <paste_URI_here> sh` (the same URI from before!)
 8. In the docker container, you need to export the database URI `export SQLALCHEMY_DATABASE_URI=<insert_db_url_here>`. Reach out to Jimmy or Duncan for the url. 
-9. In the container, invoke the necessary command for the service. (E.G. `invoke create-application-key -n "react client" -p REACT_CLIENT`) Refer to ![here](https://github.com/slacgismo/openfido/blob/master/terraform/provisioning.md) for more information.
+9. In the container, invoke the necessary command for the service. (E.G. `invoke create-application-key -n "react client" -p REACT_CLIENT`) Refer to [here](https://github.com/slacgismo/openfido/blob/master/terraform/provisioning.md) for more information.
 
 
 
