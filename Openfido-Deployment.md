@@ -24,9 +24,9 @@ Reach out to Jimmy or Duncan to get the correct token for the service you are re
 2. Make sure to include the variables file provided to you securely. This file should never be committed to github, and will eventually be phased out before production release!
 3. If you haven't already, configure your AWS profile with `aws configure --profile openfido-stage` and make sure you have your aws id key and secret key handy! backend.tf specifies the profile used for the modular deployment. Currently, the production deployment still uses staging credentials due to hardcoded rules that need to be sniffed out, as well as there being no terraform-remote-state s3 bucket.
 4. Run `terraform init` from your command line
-5. Run `terraform plan`, see if there were changes in the variables and confirm if they are necessary. Otherwise, don't alter them!
-6a. Run `terraform apply` (for minor configuration updates).
-6b. Run `terraform destroy` (for major updates) then run `terraform apply`
+5. Run `terraform plan`, see if there were changes in the variables and confirm if they are necessary. Otherwise, don't alter them!  
+6a. Run `terraform apply` (for minor configuration updates).  
+6b. Run `terraform destroy` (for major updates) then run `terraform apply`  
 
 # Docker
 
