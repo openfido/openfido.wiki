@@ -1,6 +1,6 @@
 This page will cover the deployment process and the technical aspects far more in-depth, including how to deploy individual modules without redeploying the entire application. 
 
-This is the initial write-up, and should be later edited for clarity of process. Also, always remember: Keep your repository with lf normalization! If your on a mac or linux, you use lf. If developing on windows, use a .gitattributes file and set the core to run all files as lf, and not crlf, otherwise you may run in to issues. (Links to resources on how to do this will be included later. Words of wisdom from a fellow windows user.)
+This is the initial write-up, and should be later edited for clarity of process. Also, always remember: Keep your repository with lf normalization! If your on a mac or linux, you already use lf and are fine. If developing on windows, use a .gitattributes file and set the core to run all files as lf, and not crlf, otherwise you may run in to issues. (Links to resources on how to do this will be included later. Words of wisdom from a fellow windows user.)
 
 # Ecosystem
 
