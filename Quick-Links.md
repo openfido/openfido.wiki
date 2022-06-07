@@ -13,9 +13,9 @@ This page is intended to provide links to all other repositories utilized within
 | [Weather](https://github.com/openfido/weather)      | [![validation](https://github.com/openfido/weather/actions/workflows/main.yml/badge.svg)](https://github.com/openfido/weather/actions/workflows/main.yml)       |
 | [Pole Resilience](https://github.com/openfido/pole_resilience)   | NA       |
 | [Cyme Extract](https://github.com/openfido/cyme-extract)   | [![validation](https://github.com/openfido/cyme-extract/actions/workflows/main.yml/badge.svg)](https://github.com/openfido/cyme-extract/actions/workflows/main.yml)        |
-| [Ex](https://github.com/openfido/openfido)      | Title       |
-| [Ex](https://github.com/openfido/openfido)   | Text        |
-| [Ex](https://github.com/openfido/openfido)   | Text        |
+| [Pole Create](https://github.com/openfido/pole_create)      | NA       |
+| [Census](https://github.com/openfido/census)   | [![validation](https://github.com/openfido/census/actions/workflows/main.yml/badge.svg)](https://github.com/openfido/census/actions/workflows/main.yml)       |
+| [Forecast](https://github.com/openfido/forecast)   | NA       |
 
 # Openfido CLI
 
