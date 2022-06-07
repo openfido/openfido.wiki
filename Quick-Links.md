@@ -4,8 +4,14 @@ This page is intended to provide links to all other repositories utilized within
 
 | Name        | Status      |
 | ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| [Tariff Design](https://github.com/openfido/tariff_design)      | [![validation](https://github.com/openfido/tariff_design/actions/workflows/main.yml/badge.svg)](https://github.com/openfido/tariff_design/actions/workflows/main.yml)       |
+| [Gridlabd](https://github.com/openfido/gridlabd)   | [![validation](https://github.com/openfido/gridlabd/actions/workflows/main.yml/badge.svg)](https://github.com/openfido/gridlabd/actions/workflows/main.yml)        |
+| [Hosting Capacity](https://github.com/openfido/hosting_capacity)      | [![validation](https://github.com/openfido/hosting_capacity/actions/workflows/main.yml/badge.svg)](https://github.com/openfido/hosting_capacity/actions/workflows/main.yml)       |
+| [Electrification](https://github.com/openfido/electrification)   | [![validation](https://github.com/openfido/electrification/actions/workflows/main.yml/badge.svg)](https://github.com/openfido/electrification/actions/workflows/main.yml)       |
+| [Resilience](https://github.com/openfido/resilience)      | [![validation](https://github.com/openfido/resilience/actions/workflows/main.yml/badge.svg)](https://github.com/openfido/resilience/actions/workflows/main.yml)       |
+| [Ex](https://github.com/openfido/openfido)   | Text        |
+| [Ex](https://github.com/openfido/openfido)      | Title       |
+| [Ex](https://github.com/openfido/openfido)   | Text        |
 
 # Openfido CLI
 
