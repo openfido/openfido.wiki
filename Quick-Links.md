@@ -9,8 +9,12 @@ This page is intended to provide links to all other repositories utilized within
 | [Hosting Capacity](https://github.com/openfido/hosting_capacity)      | [![validation](https://github.com/openfido/hosting_capacity/actions/workflows/main.yml/badge.svg)](https://github.com/openfido/hosting_capacity/actions/workflows/main.yml)       |
 | [Electrification](https://github.com/openfido/electrification)   | [![validation](https://github.com/openfido/electrification/actions/workflows/main.yml/badge.svg)](https://github.com/openfido/electrification/actions/workflows/main.yml)       |
 | [Resilience](https://github.com/openfido/resilience)      | [![validation](https://github.com/openfido/resilience/actions/workflows/main.yml/badge.svg)](https://github.com/openfido/resilience/actions/workflows/main.yml)       |
-| [Ex](https://github.com/openfido/openfido)   | Text        |
+| [Loadshape](https://github.com/openfido/loadshape)   | [![validation](https://github.com/openfido/loadshape/actions/workflows/main.yml/badge.svg)](https://github.com/openfido/loadshape/actions/workflows/main.yml)        |
+| [Weather](https://github.com/openfido/weather)      | [![validation](https://github.com/openfido/weather/actions/workflows/main.yml/badge.svg)](https://github.com/openfido/weather/actions/workflows/main.yml)       |
+| [Pole Resilience](https://github.com/openfido/pole_resilience)   | NA       |
+| [Cyme Extract](https://github.com/openfido/cyme-extract)   | [![validation](https://github.com/openfido/cyme-extract/actions/workflows/main.yml/badge.svg)](https://github.com/openfido/cyme-extract/actions/workflows/main.yml)        |
 | [Ex](https://github.com/openfido/openfido)      | Title       |
+| [Ex](https://github.com/openfido/openfido)   | Text        |
 | [Ex](https://github.com/openfido/openfido)   | Text        |
 
 # Openfido CLI
